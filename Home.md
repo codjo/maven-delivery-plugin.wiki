@@ -1,7 +1,6 @@
 ## Description
 
-{excerpt}
-Plugin Maven2 pour faire l'assemblage des différents modules d'une application et le livrable Delreco.{excerpt}
+Plugin Maven2 pour faire l'assemblage des différents modules d'une application et le livrable Delreco.
 
 ## Goals
 
